@@ -6,4 +6,6 @@
   * Load stuff locally, don't touch the system's python.
     * ```pip install --user pipenv```
     * ```pip install --user --upgrade pip```
+
+* [Pipenv & Virtual Environments](https://docs.python-guide.org/dev/virtualenvs/)
   
